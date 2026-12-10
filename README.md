@@ -2,6 +2,7 @@
 
 TRACE combines precomputed spectral, material and spatial evidence to predict whether material proportion estimates meet an error limit.
 This package contains frozen inference code, one example scene in five spatial arrangements, model parameters and probability calibration maps.
+The associated manuscript has been submitted for publication, and this repository will be updated with the full code and data upon acceptance.
 
 ## Run the example
 
