@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace-hsi-demo"
+version = "0.1.1"
+description = "Frozen hyperspectral trust assessment from spectral, material and spatial evidence"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+dependencies = ["numpy==2.2.6", "scipy==1.15.2"]
+
+[project.scripts]
+trace-hsi-demo = "trace_hsi.cli:main"
+trace-hsi-verify = "trace_hsi.verification:main"
+
+[tool.setuptools.packages.find]
+include = ["trace_hsi*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+trace_hsi = ["assets/*.json", "assets/data/*.npz", "assets/data/*.md", "assets/weights/*.npz", "assets/weights/*.json"]

@@ -1,0 +1,7 @@
+{
+  "data/README.md": "3dd2fff36cd434c7766c83467657bd86d246dc70ea2c9bdf300f371484f29745",
+  "data/example_evidence.npz": "5899c1788d3eb341e4c2b0410858449f6bf3700c6bcf0893d690ce6ece6812d0",
+  "expected_outputs.json": "c796f44ec6a28d1e930d97e33264ab8dc4dd573a1ab657d5ec958696e4d87cef",
+  "weights/calibration.json": "51b41608151c1e4dbfe272ba4d6978507c013d54dcbf739a6d4e5cf948b93b71",
+  "weights/trace_dc1.npz": "e8d9f4b4c9fdb3e1aa71062bc8f6f66a23edbc1b13476c3630cc185ebf8d11f1"
+}

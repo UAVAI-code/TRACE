@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "release_version": "0.1.1",
+  "example": {
+    "dataset": "DC1 derived evidence",
+    "construction_seed": 78301,
+    "texture": "stripes",
+    "spectral_family": "white_noise",
+    "component_reference_level": 0.03,
+    "base_scenes": 1,
+    "whole_arrangements": 5,
+    "regions_per_arrangement": 4,
+    "support": "48 x 48 whole field; 24 x 24 regional fields",
+    "inference_input": "reference-standardized evidence, not abundances or error labels"
+  },
+  "models": [
+    {
+      "scope": "whole",
+      "seed": 7,
+      "sha256": "4ea7dff900a6baa72380e7866cae5c1c2eb28704fb916dfa1ffe40a330a88155"
+    },
+    {
+      "scope": "whole",
+      "seed": 17,
+      "sha256": "46e5d62b3262465e61e8a4fea5d7c570bccb61dc480aaeb25554b9fb57f689d9"
+    },
+    {
+      "scope": "whole",
+      "seed": 27,
+      "sha256": "74b5a6b10913365c3a499ed80e0ee14448a58a89c1a7e5ac3c2c8c25b5a9211a"
+    },
+    {
+      "scope": "region",
+      "seed": 7,
+      "sha256": "431da6e75a3fb10f972116d1ef1a9f03f3de4a676e5b5d5b0c2789267c334c25"
+    },
+    {
+      "scope": "region",
+      "seed": 17,
+      "sha256": "7873470f0ce19c24867ef609871b20bc4dbfb2ffc16b7dea0e062933fb1d10fb"
+    },
+    {
+      "scope": "region",
+      "seed": 27,
+      "sha256": "8ec31891fd4b10bbfb9e86fa622524032d34426009a232d9f22fd1da5bcfe1e2"
+    }
+  ],
+  "feature_source_sha256": "0d05780f62c8f40181e5b5f01b7dcfacb1845f511bff28c0b37704a2cc6f4744",
+  "whole_inference_reference_sha256": "bd00a236ac24ec602593621dc83cfa61238b5769193ae0afa621ea5a98cf4748",
+  "training": "DC1 excluded from dictionary-specific training; whole and regional frozen ensembles each have three members",
+  "contains_raw_spectra": false,
+  "contains_training_examples": false,
+  "contains_evaluation_targets": false,
+  "license": "MIT",
+  "model_format": "NumPy arrays, no Python pickle objects",
+  "inference_backend": "NumPy/SciPy",
+  "original_numerical_reference": "Frozen PyTorch inference, exported independently of the NumPy implementation",
+  "release_date": "2026-12-10",
+  "regional_ensemble_order": "Calibrate and aggregate each member; form pooled-product controls within each member; average query probabilities last.",
+  "release_scope": "Precomputed-evidence inference for one DC1 scene with five arrangements.",
+  "changes_since_0_1_0": [
+    "Reorganized package and bundled assets",
+    "Corrected ensemble order of the pooled-product regional control",
+    "Added standard installation and input validation",
+    "Updated package metadata and usage documentation"
+  ]
+}
